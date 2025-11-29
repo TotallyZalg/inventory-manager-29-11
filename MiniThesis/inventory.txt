@@ -1,0 +1,11 @@
+PRODUCTS:005,Dogs,Garden,500,Cats co.
+STOCKS:005,500
+PRODUCTS:002,Cats,Garden,300,Dogs co.
+PRODUCTS:006,Bird,Food,10,Cats co.
+STOCKS:002,500
+
+[STOCKS]
+
+010,30
+[PRODUCTS]
+010,Shit,Food,5,Tao co.
